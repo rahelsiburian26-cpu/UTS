@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Service</title>
+    <!-- Hubungkan ke file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Booking Service</h2>
+
+        <form action="#" method="post">
+            <!-- Jenis Kendaraan -->
+            <label for="jenis">Jenis Kendaraan:</label>
+            <select id="jenis" name="jenis">
+                <option value="minibus">Minibus</option>
+                <option value="sedan">Sedan</option>
+                <option value="pickup">Pickup</option>
+                <option value="truk">Truk</option>
+            </select>
+
+            <!-- Nama Pemesan -->
+            <label for="nama">Nama Pemesan:</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama pemesan" required>
+
+            <!-- Kategori Peminjam -->
+            <label>Kategori Peminjam:</label>
+            <div class="radio-group">
+                <label><input type="radio" name="kategori" value="Pribadi"> Pribadi</label>
+                <label><input type="radio" name="kategori" value="Perusahaan/Organisasi"> Perusahaan/Organisasi</label>
+            </div>
+
+            <!-- Deskripsi Kebutuhan -->
+            <label for="deskripsi">Deskripsi Kebutuhan:</label>
+            <textarea id="deskripsi" name="deskripsi" rows="4" placeholder="Tuliskan deskripsi kebutuhan..."></textarea>
+
+            <!-- Jam, Tanggal Service -->
+            <label for="tanggal">Jam, Tanggal Service:</label>
+            <input type="datetime-local" id="tanggal" name="tanggal">
+
+            <!-- Request Montir -->
+            <label for="montir">Request Montir:</label>
+            <input type="text" id="montir" name="montir" placeholder="Nama montir (jika ada)">
+
+            <!-- Telepon -->
+            <label for="telepon">Telpon/HP:</label>
+            <input type="tel" id="telepon" name="telepon" placeholder="08xxxxxxxxxx">
+
+            <!-- Email -->
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="contoh@email.com">
+
+            <!-- Tombol -->
+            <div class="button-group">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
